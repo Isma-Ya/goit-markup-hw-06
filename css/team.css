@@ -26,6 +26,7 @@
   width: 100%;
 }
 
+/* ширина картки фіксована на всіх брейкпоінтах */
 .team-item {
   width: 264px;
   background-color: #ffffff;

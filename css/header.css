@@ -43,6 +43,7 @@
   color: #404bbf;
 }
 
+/* desktop-навігація й контакти на mobile приховані */
 .header-nav,
 .top-adress {
   display: none;

@@ -9,10 +9,9 @@
 
 .features-item {
   width: 100%;
-  max-width: 288px;
-  margin: 0 auto;
 }
 
+/* контейнери іконок — лише на desktop */
 .features-icon {
   display: none;
   box-sizing: border-box;
@@ -56,8 +55,6 @@
 
   .features-item {
     width: calc((100% - 24px) / 2);
-    max-width: none;
-    margin: 0;
   }
 
   .features-subtitle {

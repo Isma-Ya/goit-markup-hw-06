@@ -24,14 +24,6 @@
     <header id="header" class="header">
       <div class="container header-container">
         <a href="./index.html" class="logo"><span>Web</span>studio</a>
-        <button
-          class="burger-button"
-          type="button"
-          aria-label="Open menu"
-          aria-controls="mobile-menu"
-        >
-          <svg width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#icon-burger"></use></svg>
-        </button>
         <nav class="header-nav">
           <ul class="nav-list">
             <li><a href="#features" class="current">Features</a></li>
@@ -49,6 +41,14 @@
             </li>
           </ul>
         </address>
+        <button
+          class="burger-button"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="mobile-menu"
+        >
+          <svg width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#icon-burger"></use></svg>
+        </button>
       </div>
     </header>
 
@@ -351,29 +351,31 @@
 
     <!-- ===== MOBILE MENU ===== -->
     <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
-      <button class="mobile-menu-close" type="button" aria-label="Close menu">
-        <svg width="8" height="8" aria-hidden="true"><use href="./images/icons.svg#icon-close"></use></svg>
-      </button>
-      <nav class="mobile-menu-nav">
-        <ul class="mobile-nav-list">
-          <li><a class="mobile-nav-link" href="#features">Features</a></li>
-          <li><a class="mobile-nav-link" href="#team">Team</a></li>
-          <li><a class="mobile-nav-link" href="#portfolio">Portfolio</a></li>
-        </ul>
-      </nav>
-      <div class="mobile-menu-bottom">
-        <address class="mobile-contacts">
-          <ul class="mobile-contacts-list">
-            <li><a href="tel:+110001111111">+11 (000) 111-11-11</a></li>
-            <li><a href="mailto:info@devstudio.com">info@devstudio.com</a></li>
+      <div class="mobile-menu-container">
+        <button class="mobile-menu-close" type="button" aria-label="Close menu">
+          <svg width="8" height="8" aria-hidden="true"><use href="./images/icons.svg#icon-close"></use></svg>
+        </button>
+        <nav class="mobile-menu-nav">
+          <ul class="mobile-nav-list">
+            <li><a class="mobile-nav-link" href="#features">Features</a></li>
+            <li><a class="mobile-nav-link" href="#team">Team</a></li>
+            <li><a class="mobile-nav-link" href="#portfolio">Portfolio</a></li>
           </ul>
-        </address>
-        <ul class="social-list mobile-socials">
-          <li><a class="social-link social-link-footer" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="social-icon" width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#icon-instagram"></use></svg></a></li>
-          <li><a class="social-link social-link-footer" href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><svg class="social-icon" width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#icon-twitter"></use></svg></a></li>
-          <li><a class="social-link social-link-footer" href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="social-icon" width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#icon-facebook"></use></svg></a></li>
-          <li><a class="social-link social-link-footer" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="social-icon" width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#icon-linkedin"></use></svg></a></li>
-        </ul>
+        </nav>
+        <div class="mobile-menu-bottom">
+          <address class="mobile-contacts">
+            <ul class="mobile-contacts-list">
+              <li><a class="mobile-contacts-phone" href="tel:+110001111111">+11 (000) 111-11-11</a></li>
+              <li><a class="mobile-contacts-email" href="mailto:info@devstudio.com">info@devstudio.com</a></li>
+            </ul>
+          </address>
+          <ul class="social-list mobile-socials">
+            <li><a class="social-link social-link-footer" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="social-icon" width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#icon-instagram"></use></svg></a></li>
+            <li><a class="social-link social-link-footer" href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><svg class="social-icon" width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#icon-twitter"></use></svg></a></li>
+            <li><a class="social-link social-link-footer" href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="social-icon" width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#icon-facebook"></use></svg></a></li>
+            <li><a class="social-link social-link-footer" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="social-icon" width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#icon-linkedin"></use></svg></a></li>
+          </ul>
+        </div>
       </div>
     </div>
 
