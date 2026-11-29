@@ -22,8 +22,8 @@ ul {
 h1 {
   color: #ffffff;
   font-weight: 700;
-  font-size: 56px;
-  line-height: 1.07;
+  font-size: 36px;
+  line-height: 1.11;
   text-align: center;
   letter-spacing: inherit;
   margin: 0;
@@ -54,19 +54,18 @@ p {
 
 img {
   display: block;
-  width: 100%;
+  max-width: 100%;
   height: auto;
 }
 
 .container {
-  max-width: 1158px;
+  width: 100%;
   margin: 0 auto;
-  padding: 0 15px;
-  box-sizing: border-box;
+  padding: 0 16px;
 }
 
 .section {
-  padding: 120px 0;
+  padding: 96px 0;
 }
 
 .sr-only {
@@ -82,7 +81,6 @@ img {
   margin: -1px;
 }
 
-
 .social-list {
   display: flex;
   justify-content: center;
@@ -91,7 +89,6 @@ img {
   padding: 0;
   list-style: none;
 }
-
 
 .social-link {
   display: flex;
@@ -106,4 +103,26 @@ img {
 
 .social-icon {
   display: block;
+}
+
+@media (min-width: 768px) {
+  h1 {
+    font-size: 56px;
+    line-height: 1.07;
+  }
+
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1158px) {
+  .container {
+    max-width: 1158px;
+    padding: 0 15px;
+  }
+
+  .section {
+    padding: 120px 0;
+  }
 }
